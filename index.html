@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeria Rick and Morty</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <h1>🛸 Rick and Morty</h1>
+    <p>Galeria de personagens consumindo a API pública</p>
+  </header>
+
+  <main class="conteudo">
+    <!-- Controle de interação: lista de escolha de página -->
+    <section class="controles">
+      <label for="pagina">Escolha a página de personagens:</label>
+      <select id="pagina">
+        <option value="1">Página 1</option>
+        <option value="2">Página 2</option>
+        <option value="3">Página 3</option>
+        <option value="4">Página 4</option>
+        <option value="5">Página 5</option>
+      </select>
+      <button id="recarregar" type="button">Recarregar</button>
+    </section>
+
+    <!-- Área de status: carregando / erro / vazio -->
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <!-- Onde os cartões serão inseridos -->
+    <section id="galeria" class="galeria"></section>
+  </main>
+
+  <footer class="rodape">
+    <p>Dados fornecidos por
+      <a href="https://rickandmortyapi.com" target="_blank" rel="noopener">rickandmortyapi.com</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
